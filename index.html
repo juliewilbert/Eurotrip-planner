@@ -16,7 +16,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Arial,sans-serif}
 button,input,select,textarea{font:inherit}
 a{color:#a66f8a;text-decoration:none}
-.top{position:relative;min-height:210px;padding:16px 20px;background:linear-gradient(180deg,rgba(49,43,57,.12),rgba(49,43,57,0) 45%),url("/apple-touch-icon..PNG") center 48%/cover no-repeat;color:#42465a;border-radius:0 0 28px 28px;overflow:hidden}.header-spacer{flex:1;min-height:1px}.top:after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,rgba(255,255,255,.12));pointer-events:none}.top .topline{position:relative;z-index:1}.top .pill{background:rgba(255,255,255,.88);border-color:rgba(255,255,255,.9);backdrop-filter:blur(8px);color:#55566a}
+.top{position:relative;height:190px;min-height:190px;padding:16px 20px;background:url("/apple-touch-icon..PNG") center top/100% auto no-repeat,linear-gradient(115deg,#f8e5ed 0%,#eee9f8 48%,#e3efe8 100%);color:#42465a;border-radius:0 0 28px 28px;overflow:hidden}.header-spacer{flex:1;min-height:1px}.top .topline{position:relative;z-index:1}.top .pill{background:rgba(255,255,255,.88);border-color:rgba(255,255,255,.9);backdrop-filter:blur(8px);color:#55566a}
 .topline{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:10px;color:#9b8192}
 .top h1{font:700 36px/1.12 Arial,sans-serif;letter-spacing:0;margin:17px 0 8px;color:#45465a}
@@ -53,7 +53,7 @@ main{max-width:760px;margin:auto;padding:12px 16px 100px}
 .walk-stop{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid #f0eff3}.walk-num{width:28px;height:28px;flex:none;border-radius:50%;background:var(--pink);color:#94677f;display:grid;place-items:center;font-weight:700;font-size:12px}.walk-stop p{margin:2px 0;color:var(--muted);font-size:12px}
 .attraction{border-top:1px solid #f0eff3;padding:11px 0}.attraction summary{font-weight:600;cursor:pointer;color:#5d6075}.attraction p{font-size:13px;color:#777d8e}
 .walk-meta{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.walk-meta span{font-size:11px;background:#f3f0f8;border-radius:99px;padding:5px 9px;color:#77718c}.photo-credit{font-size:10px;color:#a0a3af;margin-top:6px}
-@media(min-width:650px){.top{padding:16px max(calc((100% - 720px)/2),28px);min-height:260px}.tabs{justify-content:center}main{padding-top:18px}.card{padding:19px}.city-hero{height:260px}.photo-tile{height:180px}}
+@media(min-width:650px){.top{padding:16px max(calc((100% - 720px)/2),28px);height:260px;min-height:260px;background-size:100% auto}.tabs{justify-content:center}main{padding-top:18px}.card{padding:19px}.city-hero{height:260px}.photo-tile{height:180px}}
 
 /* Clean, dependable system typography */
 html,body,body *{font-family:Arial,Helvetica,sans-serif!important;font-synthesis:none;font-variation-settings:normal}
