@@ -1,4 +1,4 @@
-const CACHE='trip-v2',CORE=['/','/index.html','/app.js','/eurotrip-header-banner.jpg','/apple-touch-icon.png'];
+const CACHE='trip-v3',CORE=['/','/index.html','/app.js','/eurotrip-header-banner.jpg','/apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);await c.addAll(CORE);
   const html=await (await c.match('/index.html')).text();
